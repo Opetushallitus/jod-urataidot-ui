@@ -123,7 +123,6 @@ export default defineConfig({
       'motion',
       '@headlessui/react',
       '@ark-ui/react',
-      '@floating-ui/react',
       '@internationalized/date',
       'cva',
       'tailwind-merge',
