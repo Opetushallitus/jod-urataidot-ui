@@ -17,7 +17,7 @@ export const Slider = forwardRef<HTMLInputElement, SliderProps>(
     const [focused, setFocused] = React.useState(false);
     React.useImperativeHandle(ref, () => innerRef.current!, []);
 
-    const timeoutRef = React.useRef<number>(null);
+    const timeoutRef = React.useRef<ReturnType<typeof setTimeout>>(null);
 
     const getInitialValue = () => {
       if (typeof innerRef.current?.valueAsNumber === 'number') {
